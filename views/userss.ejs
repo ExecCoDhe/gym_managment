@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    user
+    <form method="POST">
+  <label for="muscle">Muscle:</label>
+  <select id="muscle" name="muscle">
+    <option value="">Select</option>
+    <option value="bicep">bicep</option>
+    <option value="abductors">abductors</option>
+    <option value="legs">legs</option>
+  </select>
+  <br/>
+
+   <label for="name">Name:</label>
+  <select id="name" name="name">
+    <option value="">Select</option>
+  </select>
+  <br/>
+
+  <label for="reps">Close Amount:</label>
+  <select id="reps" name="reps">
+    <option value="">Select Muscle First</option>
+  </select>
+  <br/>
+
+  <input type="hidden" id="calories" name="calories"/>
+  calories Burnt: $<span id="caloriesText"></span>
+  <br/>
+
+  <button type="submit">Submit</button>
+</form>
+
+
+
+
+<script src="/javascripts/exercise.js"></script>
+</body>
+</html>
