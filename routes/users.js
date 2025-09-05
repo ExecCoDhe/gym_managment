@@ -19,8 +19,6 @@ async function fetchExercises(muscle) {
   return names;
 }
 
-const a = fetchExercises('biceps');
-
 /* GET users listing. */
 router.get('/', async function(req, res, next) {
   try {
