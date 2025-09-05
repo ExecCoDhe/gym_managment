@@ -22,7 +22,7 @@ async function fetchExercises(muscle) {
 /* GET users listing. */
 router.get('/', async function(req, res, next) {
   try {
-    res.render('userss', { title: 'My Home Page' });
+    res.render('users', { title: 'My Home Page' });
 
     // const result = await pool.query('SELECT * FROM users');
     // res.json(result.rows);

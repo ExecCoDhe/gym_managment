@@ -1,9 +1,11 @@
+require('dotenv').config();
+
 const muscleSelect = document.getElementById('muscle');
 const nameSelect = document.getElementById('name');
 const repsSelect = document.getElementById('reps');
 const submitSelect = document.getElementById('submit')
 const calorieSelect = document.getElementById('caloriesText')
-const apiKey = 'jZejzMMNlShdUcZBmspvFQ==uwO9CU5BGjN7id93';
+const apiKey = API_KEY;
 
 //fetches available exercises as per muscle group
 async function fetchExercises(muscle) {
